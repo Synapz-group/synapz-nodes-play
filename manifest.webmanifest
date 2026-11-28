@@ -1,0 +1,19 @@
+{
+  "name": "SYNAPZ HIVE",
+  "short_name": "HIVE",
+  "description": "Care for and evolve a persistent AI Node inside the SYNAPZ global Hive.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050611",
+  "theme_color": "#050611",
+  "orientation": "portrait-primary",
+  "categories": ["games", "social", "productivity"],
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
